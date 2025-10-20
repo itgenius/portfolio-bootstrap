@@ -1,0 +1,12 @@
+/* portfolio.css — change le bouton primaire (bleu) en vert */
+.btn-primary{
+  --bs-btn-bg: #16a34a;
+  --bs-btn-border-color: #16a34a;
+  --bs-btn-hover-bg: #148a3f;
+  --bs-btn-hover-border-color: #148a3f;
+  --bs-btn-active-bg: #117a39;
+  --bs-btn-active-border-color: #117a39;
+  --bs-btn-disabled-bg: #16a34a;
+  --bs-btn-disabled-border-color: #16a34a;
+  --bs-btn-color: #ffffff;
+}
